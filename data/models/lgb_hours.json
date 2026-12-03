@@ -26,11 +26,11 @@
   "high_52w",
   "risk_penalty"
  ],
- "val_ic": 0.029028503198460627,
- "val_ic_se": 0.02286336693685092,
+ "val_ic": -0.002850705763233099,
+ "val_ic_se": 0.026541409740512518,
  "val_dates": 14,
- "train_rows": 21696,
+ "train_rows": 22425,
  "embargo_dates": 1,
- "trained_at": "2026-12-02T18:40:26",
+ "trained_at": "2026-12-03T22:31:49",
  "target": "gaussian cross-sectional rank of forward return"
 }

@@ -1,6 +1,6 @@
 | # | Ticker | Name | Sector | Grade | Upside | Price | Target | α 1M | P(beat) 1M | Conf | News 7d | Δ Opinion 30d | H/D/W/M | Analysts | Sources |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **TSM** | Taiwan Semiconductor Manufac | Technology | A+ (+2.73) | **+70.1%** | 348.03 | 592.09 | +0.84% | 51.9% | 94% | 0 (40) | — | HDWM | 21 | 67 |
+| 1 | **TSM** | Taiwan Semiconductor Manufac | Technology | A+ (+2.73) | **+70.1%** | 348.03 | 592.09 | +0.85% | 51.9% | 94% | 0 (40) | — | HDWM | 21 | 67 |
 | 2 | **SPG** | Simon Property Group, Inc. | Real Estate | A+ (+2.61) | **+8.7%** | 224.09 | 243.55 | +0.28% | 52.1% | 100% | 0 (25) | ▲2/▼0 | HDWM | 21 | 50 |
 | 3 | **ADSK** | Autodesk, Inc. | Technology | A+ (+2.55) | **+41.5%** | 216.89 | 306.95 | +0.61% | 52.2% | 100% | 0 (40) | ▲0/▼1 | HDWM | 36 | 65 |
 | 4 | **LLY** | Eli Lilly and Company | Healthcare | A+ (+2.50) | **+13.8%** | 1346.24 | 1531.43 | +0.49% | 52.4% | 100% | + (40) | ▲4/▼0 | ·DWM | 32 | 66 |
@@ -16,13 +16,13 @@
 | 14 | **TTE** | TotalEnergies SE | Energy | A+ (+2.06) | **+17.7%** | 85.23 | 100.32 | +0.30% | 51.7% | 100% | 0 (40) | ▲1/▼0 | ··WM | 11 | 34 |
 | 15 | **NDSN** | Nordson Corporation | Industrials | A+ (+1.98) | **+10.0%** | 323.58 | 355.88 | +0.39% | 51.9% | 94% | + (12) | — | ··WM | 8 | 37 |
 | 16 | **FITB** | Fifth Third Bancorp | Financial Services | A (+1.97) | **+26.4%** | 47.21 | 59.69 | +0.25% | 51.6% | 100% | 0 (30) | ▲0/▼2 | HDWM | 23 | 52 |
-| 17 | **DLR** | Digital Realty Trust, Inc. | Real Estate | A (+1.91) | **+26.3%** | 175.67 | 221.91 | +0.35% | 51.4% | 100% | 0 (23) | ▲0/▼1 | HDWM | 34 | 66 |
+| 17 | **DLR** | Digital Realty Trust, Inc. | Real Estate | A (+1.91) | **+26.3%** | 175.67 | 221.91 | +0.35% | 51.4% | 100% | 0 (24) | ▲0/▼1 | HDWM | 34 | 66 |
 | 18 | **XEL** | Xcel Energy Inc. | Utilities | A (+1.88) | **+14.1%** | 79.64 | 90.90 | +0.18% | 51.4% | 100% | 0 (40) | ▲1/▼0 | H·WM | 21 | 50 |
 | 19 | **VTRS** | Viatris Inc. | Healthcare | A (+1.81) | **+14.9%** | 19.38 | 22.27 | +0.33% | 51.6% | 94% | + (40) | — | ··WM | 13 | 42 |
 | 20 | **CDNS** | Cadence Design Systems, Inc. | Technology | A (+1.80) | **+47.0%** | 278.42 | 409.28 | +0.43% | 51.1% | 94% | 0 (40) | — | HD·· | 25 | 60 |
-| 21 | **ELV** | Elevance Health, Inc. | Healthcare | A (+1.76) | **+23.6%** | 390.14 | 482.38 | +0.45% | 51.9% | 94% | 0 (34) | — | ··WM | 22 | 55 |
-| 22 | **WST** | West Pharmaceutical Services | Healthcare | A (+1.76) | **+20.9%** | 380.36 | 460.00 | +0.27% | 51.4% | 94% | + (16) | — | ··WM | 17 | 45 |
-| 23 | **RMBS** | Rambus Inc. | Technology | A (+1.74) | **+52.8%** | 95.01 | 145.14 | +1.02% | 51.7% | 100% | + (17) | ↑1/↓0 ▲1/▼0 | ·DW· | 8 | 36 |
+| 21 | **WST** | West Pharmaceutical Services | Healthcare | A (+1.76) | **+20.9%** | 380.36 | 460.00 | +0.26% | 51.4% | 94% | + (16) | — | ··WM | 17 | 45 |
+| 22 | **ELV** | Elevance Health, Inc. | Healthcare | A (+1.76) | **+23.6%** | 390.14 | 482.38 | +0.45% | 51.9% | 94% | 0 (34) | — | ··WM | 22 | 55 |
+| 23 | **RMBS** | Rambus Inc. | Technology | A (+1.74) | **+52.8%** | 95.01 | 145.14 | +1.01% | 51.7% | 100% | + (17) | ↑1/↓0 ▲1/▼0 | ·DW· | 8 | 36 |
 | 24 | **CPAY** | Corpay, Inc. | Technology | A (+1.73) | **+9.7%** | 470.14 | 515.94 | +0.27% | 51.3% | 89% | + (40) | — | ···M | 19 | 46 |
 | 25 | **SNY** | Sanofi | Healthcare | A (+1.71) | **+15.9%** | 53.48 | 62.01 | +0.42% | 51.8% | 89% | 0 (40) | ↑3/↓0 | ·DWM | 10 | 33 |
 | 26 | **USB** | U.S. Bancorp | Financial Services | A (+1.69) | **+27.4%** | 53.47 | 68.14 | +0.21% | 51.3% | 100% | 0 (29) | ▲1/▼1 | HD·M | 24 | 52 |
@@ -33,8 +33,8 @@
 | 31 | **Q** | Qnity Electronics, Inc. | Technology | A (+1.63) | **+53.2%** | 109.70 | 168.10 | +0.54% | 51.2% | 89% | + (34) | — | H··· | 10 | 39 |
 | 32 | **SOLV** | Solventum Corporation | Healthcare | A (+1.59) | **+10.8%** | 89.23 | 98.86 | +0.26% | 51.4% | 95% | 0 (13) | ↑1/↓0 ▲1/▼0 | HD·· | 16 | 45 |
 | 33 | **ALL** | The Allstate Corporation | Financial Services | A (+1.59) | **+5.7%** | 263.74 | 278.73 | +0.32% | 51.8% | 100% | 0 (40) | ↑1/↓0 ▲1/▼1 | ·DW· | 25 | 57 |
-| 34 | **MPWR** | Monolithic Power Systems, In | Technology | A (+1.58) | **+26.8%** | 1444.68 | 1831.36 | +0.69% | 51.1% | 94% | 0 (40) | — | ···M | 16 | 48 |
-| 35 | **PNW** | Pinnacle West Capital Corpor | Utilities | A (+1.58) | **+8.4%** | 100.00 | 108.44 | +0.22% | 51.6% | 94% | 0 (13) | ↑1/↓0 | ··WM | 19 | 50 |
+| 34 | **PNW** | Pinnacle West Capital Corpor | Utilities | A (+1.58) | **+8.4%** | 100.00 | 108.44 | +0.22% | 51.6% | 94% | 0 (13) | ↑1/↓0 | ··WM | 19 | 50 |
+| 35 | **MPWR** | Monolithic Power Systems, In | Technology | A (+1.58) | **+26.8%** | 1444.68 | 1831.36 | +0.69% | 51.1% | 94% | 0 (40) | — | ···M | 16 | 48 |
 | 36 | **COHR** | Coherent Corp. | Technology | A (+1.57) | **+46.4%** | 252.00 | 368.96 | +0.84% | 51.1% | 94% | + (40) | — | ·D·· | 28 | 64 |
 | 37 | **BP** | BP p.l.c. | Energy | A (+1.55) | **+25.7%** | 43.71 | 54.94 | +0.32% | 51.5% | 95% | 0 (40) | ▲1/▼0 | ··WM | 20 | 44 |
 | 38 | **C** | Citigroup Inc. | Financial Services | A (+1.54) | **+31.7%** | 112.05 | 147.60 | +0.22% | 51.1% | 100% | 0 (40) | ▲0/▼3 | HD·· | 25 | 54 |
@@ -43,8 +43,8 @@
 | 41 | **AEE** | Ameren Corporation | Utilities | A (+1.50) | **+9.6%** | 109.47 | 119.98 | +0.18% | 51.4% | 100% | + (40) | ▲2/▼0 | ··WM | 19 | 51 |
 | 42 | **NIO** | NIO Inc. | Consumer Cyclical | A (+1.49) | **+82.9%** | 2.54 | 4.65 | +0.67% | 51.6% | 100% | 0 (38) | ↑1/↓0 ▲0/▼1 | HDW· | 22 | 42 |
 | 43 | **WFC** | Wells Fargo & Company | Financial Services | A (+1.47) | **+21.8%** | 79.61 | 96.96 | +0.21% | 51.2% | 100% | 0 (40) | ▲1/▼0 | HD·· | 28 | 60 |
-| 44 | **GLBE** | Global-E Online Ltd. | Consumer Cyclical | A (+1.46) | **+32.5%** | 37.97 | 50.31 | +0.43% | 51.4% | 92% | 0 (5) | — | ··W· | 13 | 18 |
-| 45 | **FE** | FirstEnergy Corp. | Utilities | A (+1.46) | **+12.5%** | 45.94 | 51.68 | +0.11% | 51.1% | 94% | 0 (30) | — | ···M | 18 | 47 |
+| 44 | **FE** | FirstEnergy Corp. | Utilities | A (+1.46) | **+12.5%** | 45.94 | 51.68 | +0.11% | 51.1% | 94% | 0 (30) | — | ···M | 18 | 47 |
+| 45 | **GLBE** | Global-E Online Ltd. | Consumer Cyclical | A (+1.46) | **+32.5%** | 37.97 | 50.31 | +0.43% | 51.4% | 92% | 0 (5) | — | ··W· | 13 | 18 |
 | 46 | **PCG** | PG&E Corporation | Utilities | A- (+1.44) | **+21.2%** | 14.98 | 18.16 | +0.20% | 51.1% | 94% | 0 (40) | — | ·D·· | 17 | 50 |
 | 47 | **PHM** | PulteGroup, Inc. | Consumer Cyclical | A- (+1.43) | **+18.6%** | 113.81 | 135.00 | +0.23% | 50.9% | 100% | − (16) | ↑1/↓0 ▲2/▼0 | HD·· | 18 | 45 |
 | 48 | **DEO** | Diageo plc | Consumer Defensive | A- (+1.36) | **+12.0%** | 98.18 | 110.00 | +0.19% | 51.0% | 86% | 0 (40) | — | H··· | 8 | 29 |
@@ -82,7 +82,7 @@ _Every Israeli company in the universe, its Nasdaq/NYSE and Tel Aviv (TASE) line
 | 20 | **PGY** | Pagaya Technologies Ltd. | US | B (+0.35) | +98.9% | $14.68 | $29.20 | -0.02% | 50.0% | 94% | 0 (27) | — | 10 | ✓ |
 | 21 | **CGNT** | Cognyte Software Ltd. | US | B (+0.34) | +45.8% | $8.46 | $12.33 | +0.13% | 50.4% | 94% | 0 (14) | — | 4 |  |
 | 22 | **SMWB** | Similarweb Ltd. | US | B (+0.30) | +39.5% | $8.48 | $11.83 | +0.51% | 51.2% | 94% | + (24) | — | 8 | ✓ |
-| 23 | **STRS.TA** | Strauss Group Ltd. | TASE | B (+0.29) | +20.8% | ₪113.60 | ₪137.20 | +0.03% | 50.2% | 49% | 0 (1) | — | 0 |  |
+| 23 | **STRS.TA** | Strauss Group Ltd. | TASE | B (+0.30) | +20.8% | ₪113.60 | ₪137.20 | +0.03% | 50.2% | 49% | 0 (1) | — | 0 |  |
 | 24 | **WIX** | Wix.com Ltd. | US | B (+0.29) | +34.2% | $58.33 | $78.25 | +0.39% | 50.9% | 94% | 0 (19) | — | 22 | ✓ |
 | 25 | **PAZ.TA** | Paz Retail And Energy Ltd. | TASE | B (+0.26) | — | ₪830.00 | — | +0.02% | 50.1% | 32% | 0 (1) | — | 0 |  |
 | 26 | **CLBT** | Cellebrite DI Ltd. | US | B (+0.25) | +32.5% | $11.64 | $15.43 | +0.16% | 50.4% | 94% | 0 (3) | — | 8 | ✓ |
@@ -110,13 +110,13 @@ _Every Israeli company in the universe, its Nasdaq/NYSE and Tel Aviv (TASE) line
 | 48 | **OPCE.TA** | OPC Energy Ltd. | TASE | C+ (-0.41) | — | ₪115.90 | — | -0.10% | 49.7% | 32% | + (5) | — | 0 |  |
 | 49 | **CLIS.TA** | Clal Finance and Insurance L | TASE | C+ (-0.42) | +13.7% | ₪281.50 | ₪320.00 | -0.09% | 49.7% | 70% | — | — | 1 |  |
 | 50 | **PAYO** | Payoneer Global Inc. | US | C+ (-0.47) | +2.5% | $7.22 | $7.40 | -0.03% | 49.1% | 94% | − (4) | — | 6 |  |
-| 51 | **NWMD.TA** | NewMed Energy - Limited Part | TASE | C+ (-0.49) | — | ₪17.01 | — | -0.03% | 49.9% | 35% | + (4) | — | 1 |  |
-| 52 | **ASHG.TA** | Ashtrom Group Ltd. | TASE | C+ (-0.49) | — | ₪48.00 | — | -0.09% | 49.8% | 32% | 0 (3) | — | 0 |  |
+| 51 | **ASHG.TA** | Ashtrom Group Ltd. | TASE | C+ (-0.49) | — | ₪48.00 | — | -0.08% | 49.8% | 32% | 0 (3) | — | 0 |  |
+| 52 | **NWMD.TA** | NewMed Energy - Limited Part | TASE | C+ (-0.49) | — | ₪17.01 | — | -0.03% | 49.9% | 35% | + (4) | — | 1 |  |
 | 53 | **BIG.TA** | BIG Shopping Centers Ltd | TASE | C (-0.55) | — | ₪799.00 | — | -0.11% | 49.5% | 32% | 0 (3) | — | 0 |  |
 | 54 | **FOX.TA** | Fox-Wizel Ltd. | TASE | C (-0.60) | — | ₪329.40 | — | -0.12% | 49.4% | 35% | 0 (1) | — | 0 |  |
 | 55 | **AURA.TA** | Aura Investments Ltd. | TASE | C (-0.60) | — | ₪16.65 | — | -0.20% | 49.5% | 32% | 0 (1) | — | 0 |  |
 | 56 | **PERI** | Perion Network Ltd. | US | C (-0.63) | +12.5% | $11.08 | $12.47 | -0.45% | 48.9% | 94% | 0 (12) | — | 6 | ✓ |
-| 57 | **GILT** | Gilat Satellite Networks Ltd | US | C (-0.64) | +145.0% | $4.96 | $12.15 | -0.28% | 49.4% | 87% | 0 (4) | — | 4 |  |
+| 57 | **GILT** | Gilat Satellite Networks Ltd | US | C (-0.63) | +145.0% | $4.96 | $12.15 | -0.28% | 49.4% | 87% | 0 (4) | — | 4 |  |
 | 58 | **ISCD.TA** | Isracard Ltd. | TASE | C (-0.65) | — | ₪11.22 | — | -0.08% | 49.6% | 32% | 0 (1) | — | 0 |  |
 | 59 | **ALHE.TA** | Alony-Hetz Properties & Inve | TASE | C (-0.66) | — | ₪27.65 | — | -0.14% | 49.5% | 32% | 0 (1) | — | 0 |  |
 | 60 | **AMOT.TA** | Amot Investments Ltd. | TASE | C (-0.67) | +15.7% | ₪19.01 | ₪22.00 | -0.09% | 49.5% | 52% | 0 (1) | — | 1 |  |
@@ -133,7 +133,7 @@ _Every Israeli company in the universe, its Nasdaq/NYSE and Tel Aviv (TASE) line
 | 71 | **HLAN.TA** | Hilan Ltd. | TASE | C (-1.11) | +0.3% | ₪260.60 | ₪261.40 | -0.24% | 49.0% | 46% | 0 (1) | — | 0 |  |
 | 72 | **NNDM** | Nano Dimension Ltd. | US | C (-1.16) | — | $1.10 | — | -0.28% | 49.2% | 54% | 0 (11) | — | 0 |  |
 | 73 | **RDWR** | Radware Ltd. | US | C (-1.19) | +3.3% | $48.88 | $50.50 | -0.23% | 49.4% | 92% | 0 (13) | — | 3 |  |
-| 74 | **ZIM** | ZIM Integrated Shipping Serv | US | D (-1.20) | -10.6% | $33.60 | $30.05 | -0.11% | 49.4% | 100% | + (18) | ▲0/▼1 | 4 |  |
+| 74 | **ZIM** | ZIM Integrated Shipping Serv | US | D (-1.20) | -10.6% | $33.60 | $30.05 | -0.11% | 49.4% | 100% | + (17) | ▲0/▼1 | 4 |  |
 | 75 | **AZRG.TA** | Azrieli Group Ltd. | TASE | D (-1.21) | +36.2% | ₪333.00 | ₪453.50 | -0.32% | 48.5% | 62% | 0 (3) | — | 0 |  |
 | 76 | **SSYS** | Stratasys Ltd. | US | D (-1.24) | +79.3% | $5.39 | $9.67 | -0.41% | 48.9% | 84% | 0 (6) | — | 4 |  |
 | 77 | **FIBI.TA** | First International Bank of  | TASE | D (-1.33) | +16.8% | ₪214.00 | ₪250.00 | -0.21% | 49.0% | 52% | 0 (2) | — | 1 |  |
@@ -146,13 +146,13 @@ _Every Israeli company in the universe, its Nasdaq/NYSE and Tel Aviv (TASE) line
 | 84 | **ALLT** | Allot Ltd. | US | D (-1.87) | +34.3% | $9.41 | $12.64 | -0.55% | 48.5% | 94% | 0 (40) | — | 6 |  |
 | 85 | **LMND** | Lemonade, Inc. | US | D (-1.91) | +20.1% | $43.75 | $52.56 | -0.53% | 48.8% | 94% | 0 (40) | — | 11 | ✓ |
 | 86 | **ODD** | Oddity Tech Ltd. | US | D (-1.96) | +38.4% | $11.79 | $16.31 | -0.72% | 48.7% | 89% | 0 (6) | — | 11 |  |
-| 87 | **ICL** | ICL Group Ltd | US | D (-1.97) | +12.6% | $4.59 | $5.17 | -0.36% | 48.2% | 100% | 0 (7) | ▲0/▼1 | 3 |  |
+| 87 | **ICL** | ICL Group Ltd | US | D (-1.96) | +12.6% | $4.59 | $5.17 | -0.36% | 48.2% | 100% | 0 (7) | ▲0/▼1 | 3 |  |
 | 88 | **BLND** | Blend Labs, Inc. | US | D (-2.16) | +181.1% | $0.55 | $1.54 | -1.31% | 48.2% | 94% | 0 (19) | — | 5 |  |
 | 89 | **MBLY** | Mobileye Global Inc. | US | D (-2.21) | +83.7% | $4.87 | $8.95 | -0.91% | 48.1% | 95% | 0 (13) | ▲0/▼1 | 24 | ✓ |
 | 90 | **ARBE** | Arbe Robotics Ltd. | US | D (-2.39) | — | $0.24 | — | -1.18% | 48.3% | 82% | 0 (3) | — | 3 |  |
 | 91 | **INVZ** | Innoviz Technologies Ltd. | US | D (-2.43) | +18.5% | $2.11 | $2.50 | -0.86% | 49.2% | 92% | 0 (21) | — | 2 |  |
 | 92 | **ENLT** | Enlight Renewable Energy Ltd | US | D (-2.46) | -1.4% | $77.89 | $76.83 | -0.93% | 47.5% | 95% | 0 (40) | ▲0/▼1 | 8 |  |
-| 93 | **CHKP** | Check Point Software Technol | US | D (-2.85) | -12.5% | $186.31 | $163.03 | -0.59% | 47.8% | 100% | 0 (29) | ▲2/▼0 | 37 |  |
+| 93 | **CHKP** | Check Point Software Technol | US | D (-2.84) | -12.5% | $186.31 | $163.03 | -0.59% | 47.8% | 100% | 0 (29) | ▲2/▼0 | 37 |  |
 | 94 | **DSCT.TA** | Israel Discount Bank Limited | TASE | D (-2.86) | +21.0% | ₪31.23 | ₪37.79 | -0.61% | 47.3% | 75% | 0 (4) | — | 4 |  |
 | 95 | **SEDG** | SolarEdge Technologies, Inc. | US | D (-4.92) | +27.8% | $20.82 | $26.61 | -2.11% | 46.0% | 95% | − (18) | ▲0/▼1 | 24 |  |
 
